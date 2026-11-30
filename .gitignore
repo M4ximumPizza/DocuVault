@@ -1,0 +1,61 @@
+# DocuVault Runtime Data & Libraries 
+/pdf-library/
+pdf-library/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Backups & Archives
+/backups/
+backups/
+*.tar.gz
+*.zip
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+
+# Packaging & Distribution
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Logs & Temporary Files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
